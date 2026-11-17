@@ -157,15 +157,15 @@ export default function Hero() {
 
           {/* Right Content - Hero Visual */}
           <div className="relative animate-in fade-in slide-in-from-right-8 duration-1000 delay-300">
-            <Image
+            {/* <Image
               src="https://res.cloudinary.com/dxhjlkdx0/image/upload/v1764942555/ovc2mjaidgsntcdkls82.png"
               alt="Developer portrait"
               width={800}
               height={800}
               priority
               className="object-cover w-full h-full"
-            />
-            {/* <div className="relative aspect-square">
+            /> */}
+            <div className="relative aspect-square">
               
               <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-secondary via-card to-secondary border border-border shadow-2xl overflow-hidden">
                 <div className="absolute inset-0 p-8">
@@ -201,7 +201,7 @@ export default function Hero() {
               
               
               <div className="absolute -inset-4 bg-primary/10 rounded-3xl blur-2xl -z-10" />
-            </div> */}
+            </div>
           </div>
         </div>
       </div>

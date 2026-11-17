@@ -13,19 +13,19 @@ export default function About() {
             <div className="relative aspect-square max-w-lg mx-auto">
               <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-primary/20 via-primary/10 to-transparent blur-2xl" />
               <div className="relative rounded-3xl overflow-hidden border border-border bg-card shadow-2xl">
-                <Image
+                {/* <Image
                   src="https://res.cloudinary.com/dxhjlkdx0/image/upload/v1764942555/ovc2mjaidgsntcdkls82.png"
                   alt="Developer portrait"
                   width={800}
                   height={800}
                   className="object-cover w-full h-full"
-                />
+                /> */}
               </div>
               
               {/* Floating badge */}
               <div className="absolute -bottom-6 -right-6 bg-card border border-border rounded-2xl p-6 shadow-xl animate-float">
                 <div className="text-center">
-                  <div className="text-3xl font-bold">2+</div>
+                  <div className="text-3xl font-bold">3+</div>
                   <div className="text-sm text-muted-foreground">Years</div>
                 </div>
               </div>

@@ -11,6 +11,7 @@ import Script from "next/script";
 export const metadata: Metadata = {
   title: "Kamal. — Web Developer & UI Designer",
   description: "Premium portfolio showcasing modern web development and UI design work",
+  metadataBase: new URL("https://kamal.ng"),
 };
 
 export default function RootLayout({

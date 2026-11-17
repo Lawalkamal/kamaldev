@@ -29,6 +29,18 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    title: "Imoleayo CDA",
+    description:
+      "A modern website for a community developement association, showcasing their projects and initiatives.",
+      image:
+      "https://res.cloudinary.com/dxhjlkdx0/image/upload/v1794911370/txwbsqjcfi4rx5c40iin.png",
+    tags: ["TypeScript", "Tailwind CSS", "Next.js", "Firebase"],
+    link: "https://imoleayocda.ng/",
+    github: "#",
+    category: "Web Development",
+    featured: false,
+  },
+  {
     title: "Quotes",
     description: "Daily motivation quote of great scholars.",
     image:
@@ -106,7 +118,7 @@ export const projects: Project[] = [
     image:
       "https://res.cloudinary.com/dxhjlkdx0/image/upload/v1790256457/vtda54wk11zutft686te.png",
     tags: ["Cryptocurrency", "Blockchain", "Web3"],
-    link: "#",
+    link: "https://v0-gru.vercel.app/",
     github: "#",
     category: "Web Development",
     featured: true,
@@ -118,7 +130,7 @@ export const projects: Project[] = [
     image:
       "https://res.cloudinary.com/dxhjlkdx0/image/upload/v1790256458/ecje5j8wsxinxe2tmejl.png",
     tags: ["Automotive", "Web Design", "Responsive Design"],
-    link: "#",
+    link: "https://redlineautos.netlify.app/",
     github: "#",
     category: "Web Development",
     featured: true,
